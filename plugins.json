@@ -1,9 +1,9 @@
 [
     {
-        "fileHash": "sha256-148482b73d1db6b3518d7c5e632ff4f53373bfbd91df07d77e43e0a4a118e7c6",
+        "fileHash": "sha256-5fbd50310ef5efe146d35957312f3a99638d6ee28a5a0dcec9b43c0d6c77c9c2",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/ayam37-tech/mhub-extensions",
-        "fileSize": 28976,
+        "fileSize": 29865,
         "status": 3,
         "language": "es",
         "authors": [
@@ -12,7 +12,7 @@
         "tvTypes": [
             "Others"
         ],
-        "version": 7,
+        "version": 8,
         "internalName": "MediaHubBridge",
         "description": "Puente con MediaHub (Roku): permite que la TV pida a CloudStream buscar un t\u00edtulo y devolver sus enlaces. Versi\u00f3n de prueba.",
         "url": "https://raw.githubusercontent.com/ayam37-tech/mhub-extensions/main/MediaHubBridge.cs3",
